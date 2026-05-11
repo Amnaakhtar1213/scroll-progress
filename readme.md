@@ -13,7 +13,7 @@ The page shows how to combine **HTML**, **CSS**, and **JavaScript** to create an
 
 -----------------------------------------------------
 
-## Technology
+## Technology 🛠️
 
 1. **HTML**
 2. **CSS**
@@ -28,7 +28,9 @@ The page shows how to combine **HTML**, **CSS**, and **JavaScript** to create an
 ## SCREENSHOT 🖼️
 
 Here's how the page look like:
-[Click here for screenshot]()
+- [Click here for screenshot-1](ss-1.png)
+- [Click here for screenshot-1](ss-2.png)
+- [Click here for screenshot-1](ss-3.png)
 
 -------------------------------
 
