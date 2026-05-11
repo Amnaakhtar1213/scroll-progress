@@ -37,7 +37,7 @@ Here's how the page look like:
 ## LIVE DEMO 🌐
 
 Here's take a quick preview yourself:
-[Click here for live-demo]()
+[Click here for live-demo]( https://amnaakhtar1213.github.io/scroll-progress/)
 
 -------------------------------
 
